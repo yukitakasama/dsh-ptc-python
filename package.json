@@ -23,7 +23,9 @@
     "README.md",
     "CHANGELOG.md",
     "PROJECT_STRUCTURE.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-MIT",
+    "NOTICE"
   ],
   "dsh": {
     "bundle": {
@@ -48,7 +50,7 @@
     "code-runtime",
     "cpython"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "yukitakasama",
   "repository": {
     "type": "git",

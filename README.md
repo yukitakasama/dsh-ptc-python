@@ -447,4 +447,4 @@ private requireCodeTransport(): ToolDefinition {
 
 ## License
 
-MIT
+[Yukitakasama Public License 1.0 (YKPL-1.0)](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE), with the Chinese text controlling. Earlier versions were [MIT](LICENSE-MIT) licensed; current and later versions are under YKPL 1.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
